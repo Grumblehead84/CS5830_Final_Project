@@ -23,5 +23,9 @@ pystac-client>=0.9.1
 statsmodels>=0.15.0
 matplotlib>=3.11.2
 
+# Interactive map (process_data.ipynb)
+folium>=1.0.0
+branca>=0.8.2
+
 # Running the notebooks
 ipykernel>=7.4.0
