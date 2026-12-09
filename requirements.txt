@@ -18,6 +18,7 @@ requests>=2.34.2
 huggingface_hub>=2.5.0
 planetary-computer>=1.0.0
 pystac-client>=0.9.1
+pyarrow>=21.0.0          # top50_heat.py: reads GlobalBuildingAtlas GeoParquet from Source Cooperative
 
 # Analysis and plots (process_data.ipynb)
 statsmodels>=0.15.0
